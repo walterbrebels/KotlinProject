@@ -1,12 +1,13 @@
 package org.example.project
 
-import kotlin.test.Test
-import kotlin.test.assertEquals
+import io.kotest.core.spec.style.FreeSpec
+import io.kotest.matchers.shouldBe
 
-class ComposeAppCommonTest {
+class ComposeAppCommonTest: FreeSpec() {
 
-    @Test
-    fun example() {
-        assertEquals(3, 1 + 2)
+    init {
+        "example" {
+            3 shouldBe (1 + 2)
+        }
     }
 }
