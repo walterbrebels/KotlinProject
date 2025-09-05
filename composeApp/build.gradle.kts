@@ -30,7 +30,7 @@ kotlin {
         }
     }
     
-    jvm()
+    jvm("desktop")
     
     @OptIn(ExperimentalWasmDsl::class)
     wasmJs {
@@ -57,7 +57,8 @@ kotlin {
             implementation(libs.kotest.assertions.core)
             implementation(libs.kotest.framework.engine)
         }
-        jvmMain.dependencies {
+        val desktopMain by getting
+        desktopMain.dependencies {
             implementation(compose.desktop.currentOs)
             implementation(libs.kotlinx.coroutinesSwing)
         }
